@@ -1,0 +1,12 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# Generated database (re-created by notebooks/06_sql_analysis.ipynb)
+data/*.db
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
